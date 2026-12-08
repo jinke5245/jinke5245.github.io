@@ -1,0 +1,2 @@
+--platform=ubuntu-latest=ghcr.io/catthehacker/ubuntu:act-latest
+--workflows=.github/workflows/ci.yml

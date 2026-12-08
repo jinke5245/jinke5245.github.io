@@ -1,0 +1,15 @@
+{
+  "$schema": "https://www.schemastore.org/lintstagedrc.schema.json",
+  "*.{js,mjs,cjs,ts,mts,cts,css,sh}": [
+    "eslint --fix --no-warn-ignored",
+    "prettier --write"
+  ],
+  "*.{json,jsonc,json5,yml,yaml,md}": [
+    "eslint --fix --no-warn-ignored",
+    "prettier --write"
+  ],
+  "*.md": [
+    "eslint --fix --no-warn-ignored",
+    "prettier --write"
+  ]
+}

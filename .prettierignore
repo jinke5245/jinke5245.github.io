@@ -1,0 +1,9 @@
+# ignorefiles
+.gitignore
+
+# lock files
+*-lock.*
+*.lock
+
+# imported files
+.agents/skills
